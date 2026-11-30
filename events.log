@@ -1,0 +1,6 @@
+[2026-11-30T11:26:08.006449Z] [DEBUG] Checking for the settings file.
+[2026-11-30T11:26:08.009503Z] [ERROR] Example error: settings file missing.
+[2026-11-30T11:26:19.045969Z] [DEBUG] Checking for the settings file.
+[2026-11-30T11:26:19.049304Z] [ERROR] Example error: settings file missing.
+[2026-11-30T11:49:51.074586Z] [DEBUG] Checking for the settings file.
+[2026-11-30T11:49:51.077132Z] [ERROR] Example error: settings file missing.
